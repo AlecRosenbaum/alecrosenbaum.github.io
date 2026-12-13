@@ -835,5 +835,53 @@
         "text": "Notes: Hondashi is already salted, so the soy sauce is cut back slightly. Taste the broth and add a little more soy if you'd like it saltier. Avoid stirring; gently tilt the pan instead. Keeps 3–4 days in the fridge and is even better the next day."
       }
     ]
+  },
+  {
+    "name": "No-Knead Rosemary Focaccia",
+    "ingredients": {
+      "bread flour": "500 g",
+      "lukewarm water": "400 ml",
+      "instant yeast": "7 g",
+      "fine sea salt": "10 g",
+      "extra-virgin olive oil": "75 ml (2 tbsp in the dough, 3 tbsp in the pan, the rest for dimpling)",
+      "fresh rosemary": "2 sprigs, leaves picked",
+      "flaky sea salt": "1 tsp"
+    },
+    "cookware": [
+      "large bowl",
+      "spatula",
+      "9x13-inch pan",
+      "wire rack"
+    ],
+    "effort": "easy",
+    "steps": [
+      {
+        "text": "Mix: Whisk the flour, yeast, and fine salt in a large bowl. Add the water and 2 tbsp of the olive oil, and stir until no dry flour remains. It should be sticky and shaggy; don't knead."
+      },
+      {
+        "text": "First rise (~2h): Cover and leave at room temperature until doubled."
+      },
+      {
+        "text": "Fold: With wet hands, stretch one side of the dough up and over the center. Rotate the bowl and repeat 3 more times."
+      },
+      {
+        "text": "Second rise (~1h 30m): Coat a 9x13-inch pan with 3 tbsp olive oil, enough that it almost fries the bottom. Add the dough, turn it to coat, and stretch it toward the corners (if it springs back, wait 10 minutes and try again). Cover and rest until puffy."
+      },
+      {
+        "text": "Preheat (~20m): Heat the oven to 220°C / 425°F, rack in the middle."
+      },
+      {
+        "text": "Dimple and top: With oiled fingers, press all the way down to the metal all over the dough. Shallow pokes vanish in the oven. Scatter over the rosemary and flaky salt."
+      },
+      {
+        "text": "Bake (~25m): Bake until deep golden on top and crisp underneath."
+      },
+      {
+        "text": "Cool (~10m): Move to a rack so the bottom stays crisp, then cut."
+      },
+      {
+        "text": "Notes: Serves 8. All-purpose flour works too; use about 20 ml less water. Other toppings: cherry tomatoes, sliced onion, olives, or garlic slivers."
+      }
+    ]
   }
 ]
